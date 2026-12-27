@@ -1,0 +1,83 @@
+```html
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>arkadaslik testi | 3 minnos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="ust-menu">
+        <h2>♡ 3 minnos ♡</h2>
+
+        <nav>
+            <a href="index.html">ana sayfa</a>
+            <a href="anilar.html">anilarimiz</a>
+            <a href="minnoslar.html">minnoslara ozel</a>
+            <a href="test.html">arkadaslik testi</a>
+        </nav>
+    </header>
+
+    <main class="sayfa-alani">
+
+        <h1 class="sayfa-baslik">ne kadar minnosuz? ♡</h1>
+
+        <p class="sayfa-aciklama">
+            bakalim birbirimizi ne kadar taniyoruz!
+        </p>
+
+        <section class="test-kart">
+
+            <div class="soru">
+                <h3>1. en cok ne yapmayi severiz?</h3>
+                <label><input type="radio" name="s1" value="10"> birlikte gulmeyi</label>
+                <label><input type="radio" name="s1" value="0"> hic konusmamayi</label>
+                <label><input type="radio" name="s1" value="5"> uyumayi</label>
+            </div>
+
+            <div class="soru">
+                <h3>2. bir araya geldigimizde ne olur?</h3>
+                <label><input type="radio" name="s2" value="10"> kahkaha tufani</label>
+                <label><input type="radio" name="s2" value="0"> sessizlik</label>
+                <label><input type="radio" name="s2" value="5"> herkes telefonuna bakar</label>
+            </div>
+
+            <div class="soru">
+                <h3>3. grubumuzun en onemli ozelligi nedir?</h3>
+                <label><input type="radio" name="s3" value="10"> birbirimize destek olmak</label>
+                <label><input type="radio" name="s3" value="5"> birlikte yemek yemek</label>
+                <label><input type="radio" name="s3" value="0"> surekli tartismak</label>
+            </div>
+
+            <div class="soru">
+                <h3>4. birimizin basi derde girerse ne yapariz?</h3>
+                <label><input type="radio" name="s4" value="10"> hemen yardimina kosariz</label>
+                <label><input type="radio" name="s4" value="5"> once ne oldugunu sorariz</label>
+                <label><input type="radio" name="s4" value="0"> hic umursamayiz</label>
+            </div>
+
+            <div class="soru">
+                <h3>5. dostlugumuz kac puan eder?</h3>
+                <label><input type="radio" name="s5" value="10"> 1000000 puan!</label>
+                <label><input type="radio" name="s5" value="5"> 100 puan</label>
+                <label><input type="radio" name="s5" value="0"> puan yetmez</label>
+            </div>
+
+            <button class="ana-buton test-buton" onclick="testiHesapla()">
+                sonucumu goster ♡
+            </button>
+
+            <div id="sonuc" class="test-sonuc"></div>
+
+        </section>
+
+        <a href="index.html" class="ana-buton">ana sayfaya don ♡</a>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+```
